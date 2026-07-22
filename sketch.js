@@ -20,7 +20,6 @@ let angle;  // Posición en la curva
 
 let t = 0;
 
-
 function setup() {
   createCanvas(windowWidth, windowHeight); 
   // createCanvas(MAX_CANVAS, MAX_CANVAS);

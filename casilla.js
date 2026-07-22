@@ -8,7 +8,6 @@ class Casilla {
     this.g   = g; // color G
     this.b   = b; // color B
   }
-
   
   display(){ 
     this.x0  = this.x * this.w;
