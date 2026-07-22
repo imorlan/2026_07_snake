@@ -1,4 +1,4 @@
-// const MAX_CANVAS = 550;
+// const MAX_CANVAS = 100;
 const MAX_CASILLAS = 70;
 const epsilon = 0.5;
 const snake_long = 20; // longitud
